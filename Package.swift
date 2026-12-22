@@ -51,7 +51,6 @@ let package = Package(
             dependencies: ["NovaDomain", "NovaNav", "NovaCore"],
             swiftSettings: sharedSwiftSettings,
         ),
-
     ],
     swiftLanguageModes: [.v6],
 )
